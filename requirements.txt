@@ -1,0 +1,10 @@
+streamlit
+streamlit-option-menu
+numpy
+pandas
+scikit-learn
+shap
+lime
+tensorflow
+paho-mqtt
+streamlit-autorefresh
